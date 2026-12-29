@@ -18,6 +18,7 @@ let package = Package(
   name: "IEEE802Swift",
   platforms: [
     .macOS(.v26),
+    .iOS(.v26),
   ],
   products: [
     .library(name: "IEEE802", targets: ["IEEE802"]),
